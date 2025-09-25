@@ -9,7 +9,7 @@ Simula un sistema de autenticación y un dashboard con datos jerárquicos **Serv
 
 1. **Clonar el repositorio**  
    ```bash
-   git clone <URL_DEL_REPO>
+   git clone git@github.com:ohperezv06/frontend-react-test-iku.git
    cd frontend-app
    ```
 
@@ -50,8 +50,7 @@ src/
 │   ├── Header.tsx
 │   ├── ServicesList.tsx
 │   ├── ServiceChart.tsx
-│   ├── RequireAuth.tsx
-│   └── Spinner.tsx
+│   └── RequireAuth.tsx
 ├── context/             # Contextos globales
 │   └── AuthContext.tsx
 ├── hooks/               # Custom hooks
